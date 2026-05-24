@@ -1,0 +1,64 @@
+{
+  "name": "mimo-companion",
+  "version": "0.1.0",
+  "description": "Terminal-native AI coding companion powered by Xiaomi MiMo. Plan, edit, and ship code from your terminal.",
+  "type": "module",
+  "bin": {
+    "mimo": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "lint": "tsc --noEmit",
+    "test": "node --import tsx --test test/**/*.test.ts"
+  },
+  "keywords": [
+    "ai",
+    "coding-assistant",
+    "mimo",
+    "xiaomi",
+    "llm",
+    "terminal",
+    "cli",
+    "agent",
+    "developer-tools",
+    "pair-programming"
+  ],
+  "author": "aladeenictivity-lab",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "diff": "^5.2.0",
+    "dotenv": "^16.4.5",
+    "ora": "^8.1.0",
+    "prompts": "^2.4.2",
+    "yaml": "^2.5.1"
+  },
+  "devDependencies": {
+    "@types/diff": "^5.2.2",
+    "@types/node": "^20.16.5",
+    "@types/prompts": "^2.4.9",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aladeenictivity-lab/mimo-companion.git"
+  },
+  "homepage": "https://github.com/aladeenictivity-lab/mimo-companion#readme",
+  "bugs": {
+    "url": "https://github.com/aladeenictivity-lab/mimo-companion/issues"
+  }
+}
